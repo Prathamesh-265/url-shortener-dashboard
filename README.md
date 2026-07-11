@@ -2,6 +2,15 @@
 
 A lightweight, internal URL-shortening platform: create short links, set optional expiry dates or custom aliases, monitor click analytics (daily volume, referrers, browser/device/country breakdowns), and manage everything from a dashboard.
 
+## Live Demo
+
+- **App**: https://url-shortener-dashboard-pi.vercel.app
+- **API**: https://url-shortener-dashboard.onrender.com
+
+**Login**
+- Email: `admin@example.com`
+- Password: `admin123`
+
 ```
 url-shortener/
 ├── backend/    Node.js + Express + TypeScript + Prisma + PostgreSQL
