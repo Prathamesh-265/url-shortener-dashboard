@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+::selection {
+  background-color: #3DDC97;
+  color: #0D1117;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2A3140 transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: #2A3140;
+  border-radius: 4px;
+}
+
+:focus-visible {
+  outline: 2px solid #3DDC97;
+  outline-offset: 2px;
+}

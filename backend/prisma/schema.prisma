@@ -1,0 +1,51 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Link {
+  id            String    @id @default(uuid())
+  title         String
+  originalUrl   String
+  shortCode     String    @unique
+  isCustomAlias Boolean   @default(false)
+  isActive      Boolean   @default(true)
+  expiresAt     DateTime?
+  clickCount    Int       @default(0)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  deletedAt     DateTime?
+
+  clicks Click[]
+
+  @@index([shortCode])
+  @@index([deletedAt])
+  @@index([createdAt])
+}
+
+model Click {
+  id        String   @id @default(uuid())
+  linkId    String
+  link      Link     @relation(fields: [linkId], references: [id])
+  timestamp DateTime @default(now())
+  browser   String?
+  os        String?
+  device    String?
+  country   String?
+  referrer  String?
+
+  @@index([linkId, timestamp])
+}
