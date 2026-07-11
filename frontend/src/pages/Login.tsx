@@ -30,21 +30,21 @@ export function LoginPage() {
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-bg px-4">
-      <div className="w-full max-w-sm">
-        <div className="mb-8 flex flex-col items-center gap-2">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-mint/10 text-mint">
-            <Link2 size={22} />
+      <div className="w-full max-w-md">
+        <div className="mb-10 flex flex-col items-center gap-3">
+          <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-mint/10 text-mint">
+            <Link2 size={32} />
           </div>
-          <h1 className="font-display text-xl font-semibold text-text">
+          <h1 className="font-display text-3xl font-semibold text-text">
             Sign in to Snip
           </h1>
-          <p className="text-sm text-muted">
+          <p className="text-base text-muted">
             Your team's link and analytics dashboard
           </p>
         </div>
         <form
           onSubmit={handleSubmit(onSubmit)}
-          className="flex flex-col gap-4 rounded-xl border border-border bg-surface p-6 shadow-card"
+          className="flex flex-col gap-6 rounded-xl border border-border bg-surface p-8 shadow-card"
         >
           <Input
             id="email"
@@ -65,7 +65,7 @@ export function LoginPage() {
           <Button
             type="submit"
             isLoading={isSubmitting}
-            className="mt-2 w-full"
+            className="mt-3 w-full"
           >
             Sign in
           </Button>

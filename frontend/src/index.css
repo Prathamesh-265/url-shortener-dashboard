@@ -28,3 +28,7 @@ html, body, #root {
   outline: 2px solid #3DDC97;
   outline-offset: 2px;
 }
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
