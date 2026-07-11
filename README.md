@@ -4,7 +4,7 @@ A lightweight, internal URL-shortening platform: create short links, set optiona
 
 ## Live Demo
 
-- **App**: https://url-shortener-dashboard-pi.vercel.app
+- **App**: https://url-shortener-dashboard1.vercel.app
 - **API**: https://url-shortener-dashboard.onrender.com
 
 **Login**
